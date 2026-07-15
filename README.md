@@ -1,3 +1,4 @@
+🔗 **Live demo:** https://diabetespredictionsystem-iz95fxkjxsuxrzh7jgc2lz.streamlit.app/
 # 🩺 Diabetes Risk Predictor
 
 An interactive machine learning web app that predicts a patient's diabetes risk from 15 clinical and lifestyle features, and explains *why* the model made that prediction using SHAP.
